@@ -263,8 +263,8 @@ Then open `report\Order_Module_Report.html` in Edge or Chrome and print it to PD
 - Deterministic given the recorded seeds.
 - The pipeline prints a runtime and records it in `results/run_metadata.txt`.
 - Intended as simulation evidence for the P2/P3 sections of the group report.
-- Team names and student IDs are recorded in the Team section above; replace the
-  GitHub repository placeholder before submission.
+- Team names, student IDs, and the repository URL are recorded in the Team section
+  above.
 
 ## File tree
 
@@ -297,7 +297,7 @@ order_module_project/
     Order_Module_Report.html  # generated printable report
     Order_Module_Report.pdf   # 8-page A4 submission PDF
     assets/model_diagram.svg  # conceptual model figure (P1)
-    meeting_log.md            # four-meeting log template (complete commit links)
+    meeting_log.md            # four-meeting log with commit evidence
     roles_and_contributions.md
     peer_rating_Abdulkarim.md # prefilled per-rater peer forms
     peer_rating_Hood.md
