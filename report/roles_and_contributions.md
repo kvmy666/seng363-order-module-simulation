@@ -19,8 +19,8 @@ Checkout Simulation (Variant B flash sale).
 ## Substantive commit expectations
 
 Every member must make **substantive commits in their own area**, not only typo fixes in
-the report. A reasonable minimum is three to five meaningful commits per member across the
-project, for example:
+the report. The branch history records the work; the bullets below list the areas covered
+(the team may combine related steps into a single commit):
 
 - **Abdulkarim Alshdukhi (simulation/verification):** engine skeleton; thinning + event
   loop; CRN + censoring; verification script and analysis; final verification fixes.
@@ -32,16 +32,17 @@ project, for example:
   workflow/checklist; meeting log and roles file; final audit/tag.
 
 Use commit messages that name the deliverable, e.g. `P2: add thinning and CRN` or
-`P3: add queue-length grid`. Merge work through pull requests with at least one review.
+`P3: add queue-length grid`. Merge work through reviewed feature branches (or pull requests
+where the team uses them).
 
-## Commit-evidence table (complete before submission)
+## Commit-evidence table
 
 | Member | Student ID | Branch / area | Representative commit hash or link | What it contains |
 |---|---|---|---|---|
-| Abdulkarim Alshdukhi | 202202900 | feature/simulation / simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 | DES engine, thinning, CRN, censoring, and verification |
-| Hood Saud | 202206724 | feature/experiments / experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 | Experiment driver, 25x60 results, and SVG figures |
-| Naif Alanizi | 202205517 | feature/report / report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 | Model diagram, report builder, and final HTML/PDF |
-| Kriem Nwaf | 202208511 | feature/repo-tooling / repo & QA | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f | README, runner, docs, team records, and final evidence |
+| Abdulkarim Alshdukhi | 202202900 | feature/simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 | DES engine, thinning, CRN, censoring, and verification |
+| Hood Saud | 202206724 | feature/experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 | Experiment driver, 25x60 results, and SVG figures |
+| Naif Alanizi | 202205517 | feature/report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 | Model diagram, report builder, and final HTML/PDF |
+| Kriem Nwaf | 202208511 | feature/repo-tooling | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f | README, runner, docs, team records, and final evidence |
 
 Add extra rows if a member made several distinct contributions, or use one row per member
 with the most representative commits listed in the final column.

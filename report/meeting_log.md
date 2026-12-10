@@ -149,7 +149,7 @@ PDF.
 
 ---
 
-## Commit evidence log (complete before submission)
+## Commit evidence log
 
 | Meeting | Member | Branch / PR | Commit hash or link |
 |---|---|---|---|
