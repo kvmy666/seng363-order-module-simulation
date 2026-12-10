@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" font-family="Arial, Helvetica, sans-serif">
+  <title>Conceptual model of the order module with one FIFO queue and c identical servers</title>
+  <desc>Orders arrive as a Poisson process with a piecewise-constant rate: 20 per minute from 0 to 20 minutes, 40 per minute during a flash sale from 20 to 35 minutes, and 20 per minute from 35 to 60 minutes. Orders join one shared FIFO queue and are served by c identical exponential servers at 6 orders per minute each. The panel lists the main events and state variables.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L0,10 L11,5 z" fill="#2d3748"/>
+    </marker>
+    <pattern id="flashHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#fbd38d"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#dd6b20" stroke-width="2.4"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="680" fill="#ffffff"/>
+
+  <text x="500" y="39" text-anchor="middle" font-size="27" font-weight="bold" fill="#1a365d">Order Module Queueing Model — Variant B</text>
+  <text x="500" y="67" text-anchor="middle" font-size="17" fill="#4a5568">Poisson arrivals · one shared FIFO queue · c identical exponential servers</text>
+
+  <text x="80" y="106" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a365d">Orders arrive</text>
+  <rect x="50" y="130" width="60" height="30" rx="5" fill="#ffffff" stroke="#2d3748" stroke-width="1.8"/>
+  <text x="80" y="150" text-anchor="middle" font-size="15" fill="#2d3748">Order</text>
+  <rect x="50" y="180" width="60" height="30" rx="5" fill="#ffffff" stroke="#2d3748" stroke-width="1.8"/>
+  <text x="80" y="200" text-anchor="middle" font-size="15" fill="#2d3748">Order</text>
+  <rect x="50" y="230" width="60" height="30" rx="5" fill="#ffffff" stroke="#2d3748" stroke-width="1.8"/>
+  <text x="80" y="250" text-anchor="middle" font-size="15" fill="#2d3748">Order</text>
+  <line x1="112" y1="195" x2="143" y2="195" stroke="#2d3748" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="80" y="295" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a365d">λ(t) orders/min</text>
+  <text x="80" y="319" text-anchor="middle" font-size="15" fill="#4a5568">Poisson process</text>
+
+  <rect x="145" y="125" width="235" height="150" rx="12" fill="#f7fafc" stroke="#4a5568" stroke-width="2"/>
+  <text x="262" y="154" text-anchor="middle" font-size="21" font-weight="bold" fill="#1a365d">FIFO queue</text>
+  <rect x="160" y="172" width="36" height="36" rx="4" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+  <text x="178" y="196" text-anchor="middle" font-size="18" fill="#2b6cb0">O</text>
+  <rect x="201" y="172" width="36" height="36" rx="4" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+  <text x="219" y="196" text-anchor="middle" font-size="18" fill="#2b6cb0">O</text>
+  <rect x="242" y="172" width="36" height="36" rx="4" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+  <text x="260" y="196" text-anchor="middle" font-size="18" fill="#2b6cb0">O</text>
+  <rect x="283" y="172" width="36" height="36" rx="4" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+  <text x="301" y="196" text-anchor="middle" font-size="18" fill="#2b6cb0">O</text>
+  <rect x="324" y="172" width="36" height="36" rx="4" fill="#ffffff" stroke="#2b6cb0" stroke-width="1.8"/>
+  <text x="342" y="196" text-anchor="middle" font-size="18" fill="#2b6cb0">O</text>
+  <text x="262" y="240" text-anchor="middle" font-size="15" fill="#4a5568">one shared queue</text>
+  <text x="262" y="261" text-anchor="middle" font-size="15" fill="#4a5568">unlimited capacity</text>
+
+  <text x="550" y="93" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a365d">c identical servers · μ = 6 orders/min each</text>
+
+  <path d="M380,195 H405 V132.5" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <path d="M405,195 V302.5" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <line x1="405" y1="132.5" x2="433" y2="132.5" stroke="#2d3748" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="405" y1="205.5" x2="433" y2="205.5" stroke="#2d3748" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="405" y1="302.5" x2="433" y2="302.5" stroke="#2d3748" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="435" y="105" width="230" height="55" rx="9" fill="#eaf2fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="450" y="128" font-size="18" font-weight="bold" fill="#1a365d">Server 1</text>
+  <text x="450" y="150" font-size="15" fill="#4a5568">exponential service</text>
+
+  <rect x="435" y="178" width="230" height="55" rx="9" fill="#eaf2fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="450" y="201" font-size="18" font-weight="bold" fill="#1a365d">Server 2</text>
+  <text x="450" y="223" font-size="15" fill="#4a5568">exponential service</text>
+
+  <text x="550" y="263" text-anchor="middle" font-size="24" fill="#4a5568">⋮</text>
+
+  <rect x="435" y="275" width="230" height="55" rx="9" fill="#eaf2fb" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="450" y="298" font-size="18" font-weight="bold" fill="#1a365d">Server c</text>
+  <text x="450" y="320" font-size="15" fill="#4a5568">exponential service</text>
+
+  <path d="M665,132.5 H695 V302.5 H665" fill="none" stroke="#2d3748" stroke-width="2"/>
+  <line x1="695" y1="195" x2="808" y2="195" stroke="#2d3748" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="820" y="188" font-size="18" font-weight="bold" fill="#1a365d">Departures</text>
+  <text x="820" y="212" font-size="15" fill="#4a5568">orders leave system</text>
+
+  <rect x="35" y="350" width="510" height="305" rx="12" fill="#ffffff" stroke="#cbd5e0" stroke-width="2"/>
+  <text x="55" y="381" font-size="20" font-weight="bold" fill="#1a365d">Arrival-rate timeline</text>
+  <text x="55" y="404" font-size="14.5" fill="#4a5568">rate λ(t) over one 60-minute run</text>
+
+  <line x1="85" y1="610" x2="520" y2="610" stroke="#2d3748" stroke-width="2"/>
+  <line x1="90" y1="610" x2="90" y2="617" stroke="#2d3748" stroke-width="2"/>
+  <line x1="230" y1="610" x2="230" y2="617" stroke="#2d3748" stroke-width="2"/>
+  <line x1="335" y1="610" x2="335" y2="617" stroke="#2d3748" stroke-width="2"/>
+  <line x1="510" y1="610" x2="510" y2="617" stroke="#2d3748" stroke-width="2"/>
+
+  <rect x="90" y="550" width="140" height="60" fill="#bee3f8" stroke="#2b6cb0" stroke-width="2"/>
+  <rect x="230" y="490" width="105" height="120" fill="url(#flashHatch)" stroke="#c05621" stroke-width="2"/>
+  <rect x="335" y="550" width="175" height="60" fill="#bee3f8" stroke="#2b6cb0" stroke-width="2"/>
+
+  <text x="160" y="540" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a365d">20/min</text>
+  <text x="282.5" y="521" text-anchor="middle" font-size="18" font-weight="bold" fill="#7b341e">40/min</text>
+  <text x="422.5" y="540" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a365d">20/min</text>
+  <text x="282.5" y="474" text-anchor="middle" font-size="16" font-weight="bold" fill="#c05621">flash sale · 15 min</text>
+
+  <text x="90" y="637" text-anchor="middle" font-size="16" fill="#2d3748">0</text>
+  <text x="230" y="637" text-anchor="middle" font-size="16" fill="#2d3748">20</text>
+  <text x="335" y="637" text-anchor="middle" font-size="16" fill="#2d3748">35</text>
+  <text x="510" y="637" text-anchor="middle" font-size="16" fill="#2d3748">60</text>
+  <text x="58" y="567" transform="rotate(-90 58 567)" text-anchor="middle" font-size="13.5" fill="#4a5568">λ (orders/min)</text>
+
+  <rect x="560" y="350" width="405" height="175" rx="12" fill="#ffffff" stroke="#cbd5e0" stroke-width="2"/>
+  <text x="580" y="381" font-size="19" font-weight="bold" fill="#1a365d">Events / rate schedule</text>
+  <rect x="580" y="401" width="8" height="8" fill="#2b6cb0"/>
+  <text x="595" y="410" font-size="15.5" fill="#2d3748">Arrival → join FIFO or start service</text>
+  <rect x="580" y="427" width="8" height="8" fill="#2b6cb0"/>
+  <text x="595" y="436" font-size="15.5" fill="#2d3748">Service start → Lq--, B++, wait recorded</text>
+  <rect x="580" y="453" width="8" height="8" fill="#2b6cb0"/>
+  <text x="595" y="462" font-size="15.5" fill="#2d3748">Completion → B--, next order starts</text>
+  <rect x="580" y="479" width="8" height="8" fill="#c05621"/>
+  <text x="595" y="488" font-size="15.5" fill="#2d3748">Rate switch → λ(t) at 20, 35 (thinning)</text>
+  <rect x="580" y="505" width="8" height="8" fill="#2d3748"/>
+  <text x="595" y="514" font-size="15.5" fill="#2d3748">End of run → stop at t = 60 min</text>
+
+  <rect x="560" y="540" width="405" height="115" rx="12" fill="#ffffff" stroke="#cbd5e0" stroke-width="2"/>
+  <text x="580" y="571" font-size="19" font-weight="bold" fill="#1a365d">State variables</text>
+  <text x="580" y="599" font-size="15.5" fill="#2d3748">t; Lq(t); B(t); λ(t) rate regime</text>
+  <text x="580" y="625" font-size="15.5" fill="#2d3748">Cumulative arrivals, served, waits, max queue</text>
+  <text x="580" y="651" font-size="15.5" fill="#2d3748">Time integrals → utilisation, average queue</text>
+</svg>
