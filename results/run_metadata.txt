@@ -1,0 +1,42 @@
+Order Module simulation - run metadata
+======================================
+
+Generated: 2026-12-10T17:15:23
+Python version: 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]
+Python executable: C:\Program Files\Python313\python.exe
+Platform: Windows-11-10.0.26300-SP0
+Runtime: 1.057 seconds
+
+Model parameters
+----------------
+c values: 3, 4, 5, 6, 7, 8
+replications per configuration: 25
+horizon_min: 60.0
+lambda_base (orders/min): 20.0
+mu (orders/min): 6.0
+flash window (min): 20.0 to 35.0
+flash multiplier: 2.0
+lambda_flash (orders/min): 40.0
+thinning lambda_max (orders/min): 40.0
+verification configurations (no flash): 5, 4
+
+Seeds and random streams
+------------------------
+experiment base seed: 2027
+experiment replication seeds: 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051
+verification base seed: 12027
+verification replication seeds: 12027, 12028, 12029, 12030, 12031, 12032, 12033, 12034, 12035, 12036, 12037, 12038, 12039, 12040, 12041, 12042, 12043, 12044, 12045, 12046, 12047, 12048, 12049, 12050, 12051
+For replication seed s: arrival stream = random.Random(2*s + 1); service stream = random.Random(2*s + 2).
+Service requirements are drawn at arrival time, in arrival order, before server competition, so arrival and service streams are common random numbers across c for a fixed seed.
+
+Intervals
+---------
+95% confidence intervals use the t distribution with n-1 degrees of freedom; for n = 25 the critical value is t(0.975, 24) = 2.0639.
+
+Outputs
+-------
+results/experiments.csv, results/summary.csv, results/summary.md,
+results/verification.csv, results/verification.md,
+results/queue_series_c{3..8}.csv, results/run_metadata.txt
+figures/queue_length_grid.svg, figures/comparison.svg,
+figures/verification.svg
