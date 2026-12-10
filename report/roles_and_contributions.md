@@ -38,10 +38,10 @@ Use commit messages that name the deliverable, e.g. `P2: add thinning and CRN` o
 
 | Member | Student ID | Branch / area | Representative commit hash or link | What it contains |
 |---|---|---|---|---|
-| Abdulkarim Alshdukhi | 202202900 | [branch] / simulation | [hash or URL] | [engine/verification work] |
-| Hood Saud | 202206724 | [branch] / experiments | [hash or URL] | [experiment/figures work] |
-| Naif Alanizi | 202205517 | [branch] / report | [hash or URL] | [model/report work] |
-| Kriem Nwaf | 202208511 | [branch] / repo & QA | [hash or URL] | [tooling/QA work] |
+| Abdulkarim Alshdukhi | 202202900 | feature/simulation / simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 | DES engine, thinning, CRN, censoring, and verification |
+| Hood Saud | 202206724 | feature/experiments / experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 | Experiment driver, 25x60 results, and SVG figures |
+| Naif Alanizi | 202205517 | feature/report / report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 | Model diagram, report builder, and final HTML/PDF |
+| Kriem Nwaf | 202208511 | feature/repo-tooling / repo & QA | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f | README, runner, docs, team records, and final evidence |
 
 Add extra rows if a member made several distinct contributions, or use one row per member
 with the most representative commits listed in the final column.

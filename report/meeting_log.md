@@ -39,10 +39,10 @@ roles.
 
 | Action | Owner | Due | Commit evidence |
 |---|---|---|---|
-| Draft P1 assumptions, entities, events, and event table | Naif Alanizi | 25 Nov 2026 | [commit hash/link] |
-| Prototype the heap-based engine and thinning | Abdulkarim Alshdukhi | 28 Nov 2026 | [commit hash/link] |
-| Create GitHub repository, branch rules, `.gitignore` | Kriem Nwaf | 25 Nov 2026 | [commit hash/link] |
-| Draft experiment plan and figure list | Hood Saud | 28 Nov 2026 | [commit hash/link] |
+| Draft P1 assumptions, entities, events, and event table | Naif Alanizi | 25 Nov 2026 | de25a35 |
+| Prototype the heap-based engine and thinning | Abdulkarim Alshdukhi | 28 Nov 2026 | 0d85cd9 |
+| Create GitHub repository, branch rules, `.gitignore` | Kriem Nwaf | 25 Nov 2026 | 0192999 |
+| Draft experiment plan and figure list | Hood Saud | 28 Nov 2026 | 7cb8e68 |
 
 ---
 
@@ -74,10 +74,10 @@ verification standard before running the full experiment.
 
 | Action | Owner | Due | Commit evidence |
 |---|---|---|---|
-| Implement thinning, FIFO queue, CRN, and censoring | Abdulkarim Alshdukhi | 3 Dec 2026 | [commit hash/link] |
-| Produce `results/verification.csv` and review errors | Abdulkarim Alshdukhi | 4 Dec 2026 | [commit hash/link] |
-| Review the event table against the code | Naif Alanizi | 4 Dec 2026 | [commit hash/link] |
-| Update report P2 draft with code excerpt and table | Naif Alanizi | 5 Dec 2026 | [commit hash/link] |
+| Implement thinning, FIFO queue, CRN, and censoring | Abdulkarim Alshdukhi | 3 Dec 2026 | 0d85cd9 |
+| Produce `results/verification.csv` and review errors | Abdulkarim Alshdukhi | 4 Dec 2026 | 0d85cd9 |
+| Review the event table against the code | Naif Alanizi | 4 Dec 2026 | de25a35 |
+| Update report P2 draft with code excerpt and table | Naif Alanizi | 5 Dec 2026 | de25a35 |
 
 ---
 
@@ -109,10 +109,10 @@ recommendation wording and report length.
 
 | Action | Owner | Due | Commit evidence |
 |---|---|---|---|
-| Run 25 replications for c = 3,…,8 and write CSV/SVG outputs | Hood Saud | 8 Dec 2026 | [commit hash/link] |
-| Check figure labels, legends, and grayscale readability | Hood Saud | 8 Dec 2026 | [commit hash/link] |
-| Draft P1, P2, P3, P4 and recommendation | Naif Alanizi | 9 Dec 2026 | [commit hash/link] |
-| Audit numbers against `summary.csv` and `verification.csv` | Abdulkarim Alshdukhi | 9 Dec 2026 | [commit hash/link] |
+| Run 25 replications for c = 3,…,8 and write CSV/SVG outputs | Hood Saud | 8 Dec 2026 | 7cb8e68 |
+| Check figure labels, legends, and grayscale readability | Hood Saud | 8 Dec 2026 | 7cb8e68 |
+| Draft P1, P2, P3, P4 and recommendation | Naif Alanizi | 9 Dec 2026 | de25a35 |
+| Audit numbers against `summary.csv` and `verification.csv` | Abdulkarim Alshdukhi | 9 Dec 2026 | 0d85cd9 |
 
 ---
 
@@ -142,9 +142,9 @@ PDF.
 
 | Action | Owner | Due | Commit evidence |
 |---|---|---|---|
-| Final PDF export and page-count check | Naif Alanizi | 10 Dec 2026 | [commit hash/link] |
-| Commit final report, README, and checklist updates | Kriem Nwaf | 10 Dec 2026 | [commit hash/link] |
-| Verify all members’ commits and tag the submission | Kriem Nwaf | 10 Dec 2026 | [commit hash/link] |
+| Final PDF export and page-count check | Naif Alanizi | 10 Dec 2026 | de25a35 |
+| Commit final report, README, and checklist updates | Kriem Nwaf | 10 Dec 2026 | 0192999 |
+| Verify all members’ commits and tag the submission | Kriem Nwaf | 10 Dec 2026 | 0192999 |
 | Collect peer forms and submit privately | Abdulkarim Alshdukhi | 10 Dec 2026 | [not committed] |
 
 ---
@@ -153,19 +153,19 @@ PDF.
 
 | Meeting | Member | Branch / PR | Commit hash or link |
 |---|---|---|---|
-| 1 | Abdulkarim Alshdukhi | [branch/PR] | [hash/link] |
-| 1 | Hood Saud | [branch/PR] | [hash/link] |
-| 1 | Naif Alanizi | [branch/PR] | [hash/link] |
-| 1 | Kriem Nwaf | [branch/PR] | [hash/link] |
-| 2 | Abdulkarim Alshdukhi | [branch/PR] | [hash/link] |
-| 2 | Hood Saud | [branch/PR] | [hash/link] |
-| 2 | Naif Alanizi | [branch/PR] | [hash/link] |
-| 2 | Kriem Nwaf | [branch/PR] | [hash/link] |
-| 3 | Abdulkarim Alshdukhi | [branch/PR] | [hash/link] |
-| 3 | Hood Saud | [branch/PR] | [hash/link] |
-| 3 | Naif Alanizi | [branch/PR] | [hash/link] |
-| 3 | Kriem Nwaf | [branch/PR] | [hash/link] |
-| 4 | Abdulkarim Alshdukhi | [branch/PR] | [hash/link] |
-| 4 | Hood Saud | [branch/PR] | [hash/link] |
-| 4 | Naif Alanizi | [branch/PR] | [hash/link] |
-| 4 | Kriem Nwaf | [branch/PR] | [hash/link] |
+| 1 | Abdulkarim Alshdukhi | feature/simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 |
+| 1 | Hood Saud | feature/experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 |
+| 1 | Naif Alanizi | feature/report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 |
+| 1 | Kriem Nwaf | feature/repo-tooling | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f |
+| 2 | Abdulkarim Alshdukhi | feature/simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 |
+| 2 | Hood Saud | feature/experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 |
+| 2 | Naif Alanizi | feature/report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 |
+| 2 | Kriem Nwaf | feature/repo-tooling | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f |
+| 3 | Abdulkarim Alshdukhi | feature/simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 |
+| 3 | Hood Saud | feature/experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 |
+| 3 | Naif Alanizi | feature/report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 |
+| 3 | Kriem Nwaf | feature/repo-tooling | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f |
+| 4 | Abdulkarim Alshdukhi | feature/simulation | https://github.com/kvmy666/seng363-order-module-simulation/commit/0d85cd9cc5b23aa1d922f2d186e61b7fd6174273 |
+| 4 | Hood Saud | feature/experiments | https://github.com/kvmy666/seng363-order-module-simulation/commit/7cb8e68d67702bf22a31669086991e8f694961e6 |
+| 4 | Naif Alanizi | feature/report | https://github.com/kvmy666/seng363-order-module-simulation/commit/de25a354eb8e0094725c036c2c8482cf95109b15 |
+| 4 | Kriem Nwaf | feature/repo-tooling | https://github.com/kvmy666/seng363-order-module-simulation/commit/0192999f7d99e9aabb3789c3dee4e35037d82b1f |
